@@ -1,38 +1,91 @@
-.App {
-  text-align: center;
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+  margin: 20px;
+  background: #f6f8fa;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(20, 20, 20, 0.06);
+  max-width: 1000px;
+  margin: 12px auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 {
+  margin: 0 0 12px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.controls {
   display: flex;
-  flex-direction: column;
+  gap: 8px;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+input[type="text"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d0d7de;
+  width: 260px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 0;
+  background: #0366d6;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+#status {
+  margin-left: 12px;
+  font-style: italic;
+}
+
+.semester {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #e1e4e8;
+  background: #fbfbfc;
+}
+
+.semester-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #e6eef6;
+  text-align: left;
+}
+
+thead th {
+  background: #f1f5f9;
+}
+
+.semester-gpa {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+.small {
+  font-size: 13px;
+  color: #555;
 }

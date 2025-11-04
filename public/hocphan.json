@@ -1,0 +1,18 @@
+[
+  {"cid":"IT3090","name":"Cơ sở dữ liệu","credits":3},
+  {"cid":"SSH1141","name":"Lịch sử Đảng Cộng sản Việt Nam","credits":2},
+  {"cid":"IT4785","name":"Phát triển ứng dụng cho thiết bị di động","credits":2},
+  {"cid":"IT4172","name":"Xử lý tín hiệu","credits":2},
+  {"cid":"IT4593","name":"Nhập môn kỹ thuật truyền thông","credits":2},
+  {"cid":"IT3180","name":"Nhập môn công nghệ phần mềm","credits":3},
+  {"cid":"PE2801","name":"Nhảy xa","credits":0},
+  {"cid":"MI1141","name":"Đại số","credits":4},
+  {"cid":"IT4060","name":"Lập trình mạng","credits":2},
+  {"cid":"PE2601","name":"Chạy","credits":0},
+  {"cid":"IT3120","name":"Phân tích và thiết kế hệ thống","credits":2},
+  {"cid":"IT4015","name":"Nhập môn An toàn thông tin","credits":3},
+  {"cid":"IT3170","name":"Thuật toán ứng dụng","credits":2},
+  {"cid":"IT2030","name":"Technical Writing and Presentation","credits":3},
+  {"cid":"PE2201","name":"Đóng đá 1","credits":0},
+  {"cid":"IT4611","name":"Các hệ thống phân tán và ứng dụng","credits":2}
+]
